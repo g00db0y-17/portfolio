@@ -1,0 +1,6 @@
+{
+  "name": "RAFI — Creative Digital Professional Portfolio",
+  "description": "Personal portfolio of Imam Hasan Al Rafi (RAFI) showcasing AI solutions, professional video editing, digital marketing, virtual assistance, and modern web development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
